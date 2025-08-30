@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/1eb71e68aa.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="container">
+    <div class="music-player">
+      <h1 class="music-name">Stay With Me</h1>
+      <p class="artist-name">CHANYEOL Ft. PUNCH</p>
+
+      <div class="disk"></div>
+
+      <audio src="" id="audio"></audio>
+
+
+      <div class="song-slider">
+        <input type="range" value="0" class="seek-bar">
+        <div class="song-times">
+          <span class="current-time">00:00</span>
+          <span class="song-duration">00:00</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div><i class="fa-solid fa-backward" id="backwardBtn"></i></div>
+        <div><i class="fa-solid fa-play" id="playBtn"></i></div>
+        <div><i class="fa-solid fa-forward" id="forwardBtn"></i></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
